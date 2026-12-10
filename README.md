@@ -12,11 +12,13 @@
 | [0136-single-number](https://github.com/anjney108/anjneyLeetcode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/anjney108/anjneyLeetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/anjney108/anjneyLeetcode/tree/master/0169-majority-element) |
+| [2295-replace-elements-in-an-array](https://github.com/anjney108/anjneyLeetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anjney108/anjneyLeetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/anjney108/anjneyLeetcode/tree/master/0169-majority-element) |
+| [2295-replace-elements-in-an-array](https://github.com/anjney108/anjneyLeetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -65,4 +67,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anjney108/anjneyLeetcode/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/anjney108/anjneyLeetcode/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
